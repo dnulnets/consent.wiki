@@ -22,3 +22,4 @@ This is an example IT-Service that allows users to register and login to see the
 In this prototype both the Example IT-Service and the Consent Handler Service are merged together but for real life scenarios that should not be the case.
 
 ## The External System Consent Handling Interface
+This interface allows external companies to allow their IT-Service (outside the consortium) to create an initial consent file for the user, to create new consent forms for a user and to check a consent forms status. It is the same as the Example IT-Service above with the difference that for internal companies they can use the blockchain directly.
