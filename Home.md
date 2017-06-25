@@ -1,9 +1,9 @@
 # Consent Handling
-This wiki page describes a consent handling prototype based on a consortium block chain. For the prototype there is only one authority and partner of the consortium.
+This wiki page describes a consent handling prototype based on a consortium blockchain. For the current prototype setup there is only one authority and partner in the consortium.
 
 ![Solution overview](https://github.com/dnulnets/consent/blob/master/doc/system.png)
 
-**Disclaimer!** This is work in progress and do not by any means make any claims of being bug free, exhaustive or being a provider of a block chain for this purpose. It contains a sample IT-service provided by a company, a set of public web applications for consent handling and registration, a PoA blockchain, source code and wiki describing the system analysis, information model, solution overview and contract model.
+**Disclaimer!** This is work in progress and do not by any means make any claims of being bug free, exhaustive or being a provider of a blockchain for this purpose. It contains a sample IT-service provided by a company, a set of public web applications for consent handling and registration, a PoA blockchain, source code and wiki describing the system analysis, information model, solution overview and contract model.
 
 ## What is a consent?
 When one person voluntarily agrees to the proposal or desires of another.
