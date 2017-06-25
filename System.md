@@ -3,6 +3,8 @@ The system consists of a private blockchain with a proof of authority for mining
 
 ![Solution overview](https://github.com/dnulnets/consent/blob/master/doc/system.png)
 
+In this prototype an ethereum account for the Consent Chain will be created for each user and administrator when they register. Either for the Consent Handling Service or the Example IT-Service. This account is not the same as the account used for signing of a consent form since it will probably be connected to an identity outside the Consent Chain and stored on the users own device.
+
 **Company A**, either internal or external to the consortium, can administrate their consent factory on the blockchain through the consortiums web portal and request new consent forms for users of the IT-Service they are responsible for.
 
 **Company B** are an external company to the consortium and can only check the status of a consent form, creating consent files and requesting consents by using the external consortium REST interface. They are considered a **Company A** when administrating their consent factory.
