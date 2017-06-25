@@ -1,5 +1,8 @@
 # Consent Handling
-This wiki page describes a consent handling prototype based on a PoA blockchain. It is work in progress and do not by any means make any claims of being bug free, exhaustive or being an provider of a PoA blockchain. It contains a sample IT-service provided by a company, a Dapp for consent handling, a PoA blockchain and theese pages describing the system analysis, information model, solution overview and contract model.
+This wiki page describes a consent handling prototype based on a consortium block chain. Currently there is only one authority and partner of the consortium but it is meant to prove a concept.
+
+**Disclaimer!** It is work in progress and do not by any means make any claims of being bug free, exhaustive or being a provider of a block chain for this purpose. It contains a sample IT-service provided by a company, a set of public web applications for consent handling and registration, a PoA blockchain, source code and wiki describing the system analysis, information model, solution overview and contract model.
+
 ## What is a consent?
 When one person voluntarily agrees to the proposal or desires of another.
 
