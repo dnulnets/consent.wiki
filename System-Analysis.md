@@ -1,7 +1,7 @@
 # System Analysis
 This is a very high level system analysis and requirements gathering for the prototype.
 ## Information model
-![Information model](https://github.com/dnulnets/consent2/blob/master/doc/model.gif)
+![Information model](https://github.com/dnulnets/consent/blob/master/doc/information.png)
 
 A consent form contains a title, a textual description, the purpose of the consent, who requested it and its state, i.e. accepted, denied, requested and withdrawn. The consent form is stored in the consent file related to the user. A consent form is generated when the company want to use the information gathered for a specific service for another purpose than initially stated. A consent form can be used for the initial purpose also, but is usually seen as an agreement that is done when initially signing up for the service. This solution support both use cases and is a decision the company has to make.
 
