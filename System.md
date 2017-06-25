@@ -7,7 +7,7 @@ The system consists of a private blockchain with a proof of authority for mining
 
 **Company B** are an external to the consortium and can only check the status of a consent form by using the external REST interface to the consortium and provide a hash to the consent form. The system will check that Company B are the requestor of the consent form before replying. They are considered a **Company A** when administrating their consent factory.
 
-**Company C** are internal to the consortium and can perform any operations on the blockchain.
+**Company C** are internal to the consortium and can perform any operations on the blockchain. They do not have to use the administrators interface for consent handling but can go towards the contracts directly.
 
 **Company D:s** are internal to the consortium and performs the mining of the blocks in the blockchain. They are the authorities of the consortium and can perform any operation on the blockchain.
 
