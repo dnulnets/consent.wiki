@@ -12,5 +12,13 @@ The system consists of a private blockchain with a proof of authority for mining
 **Company D:s** are internal to the consortium and performs the mining of the blocks in the blockchain. They are the authorities of the consortium and can perform any operation on the blockchain.
 
 ## The Consent Handler Service
+The consent handler service is a web application that allows administrators to manage their consent factory, i.e. consent templates and makes it possible to create new consent forms for users, based on those templates.
+
+In addition to this it also allows users, who have registered for the IT-Service to manage their consent forms.
+
 ## The Example IT-Service
-## The External System Consent Check Interface
+This is an example IT-Service that allows users to register and login to see their consent file hash number and the mapping from user to consent file is stored in a mongo database.
+
+In this prototype both the Example IT-Service and the Consent Handler Service are merged together but for real life scenarios that should not be the case.
+
+## The External System Consent Handling Interface
