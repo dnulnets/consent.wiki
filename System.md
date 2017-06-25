@@ -1,9 +1,11 @@
 # System overview
-The system consists of a private blockchain with a proof of authority for mining, a set of contracts, an example IT-Service and a Consent Handling Service (for the prototype they are provided by the same physical express node). It also uses the users ethereum account, from the mainnet e.g., for signature when accepting or denying a consent form. The users ethereum account has to be verified to belong to the user by some mechanism outside this prototype. If the user do not have one or choose to not use it they have to sign by entering the password again for their account on the Consent Handling Service.
+The system consists of a private blockchain, Consent Chain, with a proof of authority for mining, a set of contracts, an example IT-Service and a Consent Handling Service. It also uses the users external ethereum account, e.g. from the mainnet, or other blockchains, for signature when accepting or denying a consent form. If the user do not have one or choose to not use it they have to sign by entering the password again for their account on the Consent Handling Service.
 
 ![Solution overview](https://github.com/dnulnets/consent/blob/master/doc/system.png)
 
-In this prototype an ethereum account for the Consent Chain will be created for each user and administrator when they register. Either for the Consent Handling Service or the Example IT-Service. This account is not the same as the account used for signing of a consent form since it will probably be connected to an identity outside the Consent Chain and stored on the users own device.
+In this prototype a Consent Chain ethereum account will be created for each user and administrator when they register. 
+
+**Note!** The Consent Chain ethereum account is not the same as the external ethereum account used for signing of the consent form. The external ethereum account is **probably** connected to an identity outside the Consent Chain and stored in the users keystore on their device.
 
 **Company A**, either internal or external to the consortium, can administrate their consent factory on the blockchain through the consortiums web portal and request new consent forms for users of the IT-Service they are responsible for.
 
