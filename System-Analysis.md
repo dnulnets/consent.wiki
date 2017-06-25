@@ -16,5 +16,5 @@ The **Consent Service** is the service provided by the consortium for the user t
 ## Use cases
 This list contains a set of use cases supported in the prototype. They are by no means complete or final.
 
-1. [Company use cases](https://github.com/dnulnets/consent2/wiki/Use-Case-Company)
-2. [User use cases](https://github.com/dnulnets/consent2/wiki/Use-Case-User)
+1. [Company use cases](https://github.com/dnulnets/consent/wiki/Use-Case-Company)
+2. [User use cases](https://github.com/dnulnets/consent/wiki/Use-Case-User)
