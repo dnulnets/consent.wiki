@@ -1,11 +1,11 @@
 # System overview
-The system consists of a private blockchain, Consent Chain, with a proof of authority for mining, a set of contracts, an example IT-Service and a Consent Handling Service. It also uses the users external ethereum account, e.g. from the mainnet, or other blockchains, for signature when accepting or denying a consent form. If the user do not have one or choose to not use it they have to sign by entering the password again for their account on the Consent Handling Service.
+The system consists of a private blockchain, the Consent Chain, with a proof of authority for mining, a set of contracts, an example IT-Service and a Consent Handling Service. It also uses the users external ethereum account e.g. from the mainnet, or other blockchains, for signature when accepting or denying a consent form. If the user do not have one or choose to not use it they have to sign by entering the password again for their account on the Consent Handling Service but that will be a weaker signature.
 
 ![Solution overview](https://github.com/dnulnets/consent/blob/master/doc/system.png)
 
 In this prototype a Consent Chain ethereum account will be created for each user and administrator when they register. 
 
-**Note!** The Consent Chain ethereum account is not the same as the external ethereum account used for signing of the consent form. The external ethereum account is **probably** connected to an identity outside the Consent Chain and stored in the users keystore on their device.
+**Note!** The Consent Chain ethereum account is not the same as the external ethereum account used for signing of the consent form. The external ethereum account is **probably** connected to an identity outside the Consent Chain and stored in the users keystore on their device. It will be a stronger signature if the form is signed by this account.
 
 **Company A**, either internal or external to the consortium, can administrate their consent factory on the blockchain through the consortiums web portal and request new consent forms for users of the IT-Service they are responsible for.
 
@@ -18,7 +18,7 @@ In this prototype a Consent Chain ethereum account will be created for each user
 ## The Consent Handler Service
 The consent handler service is a web application that allows administrators to manage their consent factory, i.e. consent templates and makes it possible to create new consent forms for users, based on those templates.
 
-In addition to this it also allows users, who have registered for the IT-Service to manage their consent forms.
+In addition to this it also allows users, who have registered for the IT-Service to manage their consent forms. This could also have been developed as a dapp running on the users device connected to the mainnet or other blockchain where his external ethereum account is located. The dapp could then via REST call the Consent Handler Service.
 
 ## The Example IT-Service
 This is an example IT-Service that allows users to register and login to see their consent file hash number and the mapping from user to consent file is stored in a mongo database.
