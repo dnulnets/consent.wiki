@@ -1,11 +1,11 @@
 # System overview
-The system consists of a private blockchain, the Consent Chain, with a proof of authority for mining, a set of contracts, an example IT-Service and a Consent Handling Service. It also uses the users external ethereum account e.g. from the mainnet, or other blockchains, for signature when accepting or denying a consent form. If the user do not have one or choose to not use it they have to sign by entering the password again for their account on the Consent Handling Service but that will be a weaker signature.
+The system consists of a private blockchain, the Consent Chain, with a proof of authority for mining, a set of contracts, an example IT-Service and a Consent Handling Service. It also uses the users external ethereum account e.g. from the mainnet, or other public blockchains, for signature when accepting or denying a consent form. If the user do not have one or choose to not use it they have to sign by entering the password again for their ethereum account on the Consent Chain that is created during registration. That will be a weaker signature.
 
 ![Solution overview](https://github.com/dnulnets/consent/blob/master/doc/system.png)
 
-In this prototype a Consent Chain ethereum account will be created for each user and administrator when they register. 
+In this prototype an ethereum account on the Consent Chain will be created for each user and administrator when they register. 
 
-**Note!** The Consent Chain ethereum account is not the same as the external ethereum account used for signing of the consent form. The external ethereum account is **probably** connected to an identity outside the Consent Chain and stored in the users keystore on their device. It will be a stronger signature if the form is signed by this account.
+**Note!** The ethereum account on the Consent Chain is not the same as the external ethereum account used for signing of the consent form. The external ethereum account is **probably** stored in the users keystore on their device and belongs to some public blockchain where the users also have some identity connected to it. It will be a stronger signature if the form is signed by this account. The user do not have to be a full node for this blockchain since it is only the signing we are after.
 
 **Company A**, either internal or external to the consortium, can administrate their consent factory on the blockchain through the consortiums web portal and request new consent forms for users of the IT-Service they are responsible for.
 
