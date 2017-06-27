@@ -21,7 +21,7 @@ A contract that holds the generic (user agnostic) parts of a consent such as tit
 
 ![Contract ownership](https://github.com/dnulnets/consent/blob/master/doc/owner.png)
 
-Typically the owner of a contract is the one that controls its content and life cycle. In this model it is the **tx.origin**. In some cases another user or contract can change the state of a contract even if he is not the owner and the other way around as well. This depends on how the functions are design in the contract.
+Typically the owner of a contract is the one that controls its content and life cycle. In this model it is the **tx.origin**. In some cases another user or contract can change the state of a contract even if he is not the owner and the other way around as well. For example a user is the only one that can accept or deny a consent form, even when a company is the owner of the consent form. This depends on how the functions are designed to operate in the contract.
 
 ## Created by
 
