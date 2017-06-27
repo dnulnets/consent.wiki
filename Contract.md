@@ -28,7 +28,7 @@ Typically the owner of a contract is the one that controls its content and life 
 ![Contract creator](https://github.com/dnulnets/consent/blob/master/doc/created.png)
 
 
-A creator of a contract is the one who made the call to the "new" operation of the contract, i.e. the first caller upstreams the call chain. In this model that is another contract, the only exception is the **ConsentFactory** which is created by a partner in the consortium. In solidity the first upstream caller is the **msg.sender**.
+A creator of a contract is the one who made the call to the "new" operation of the contract, i.e. the first caller upstreams the call chain. In this model that is another contract, the only exception is the **ConsentFactory** which is created by a member in the consortium. In solidity the first upstream caller is the **msg.sender**.
 
 
 ## Other relations
