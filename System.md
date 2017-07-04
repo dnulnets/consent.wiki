@@ -1,7 +1,7 @@
 # System overview
 The system consists of a private blockchain, the Consent Chain, with a proof of authority for mining, a set of contracts, an example IT-Service and a Consent Handling Service. It also uses the users external ethereum account e.g. from the mainnet, or other public blockchains, for signature when accepting or denying a consent form. If the user do not have one or choose to not use it they have to sign by entering the password again for their ethereum account on the Consent Chain that is created during registration.
 
-This solution do not handle digital identity but is strongly related to it. How to connect them two or create a digital identity inside the Consent Chain is not considered in this prototype. This prototype accepts signature from an external ethereum account e.g. from the mainnnet or other public blockchains, stored locally in the users keystore. If not provided by the user it falls back to creating a signature based on the Consent Chain ethereum account for the user. In both cases it requires the password for unlocking the account.
+This solution do not handle digital identity but is strongly related to it. How to connect them two or create a digital identity inside the Consent Chain is not considered in this prototype. This prototype accepts signature from an external ethereum account e.g. from the mainnnet or other public blockchains, stored locally in the users keystore. If not provided by the user the system falls back to creating a signature based on the Consent Chain ethereum account for the user. In both cases it requires the password for unlocking the account.
 
 ![Solution overview](https://github.com/dnulnets/consent/blob/master/doc/system.png)
 
